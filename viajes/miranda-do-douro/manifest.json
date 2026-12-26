@@ -1,0 +1,207 @@
+{
+  "version": 1798289812001,
+  "titulo": "Miranda do Douro",
+  "fecha_inicio": "2026-04-23",
+  "fecha_fin": "2026-04-23",
+  "color_texto": "#7A3E9D",
+  "texto": "",
+  "planeta": {
+    "modo": "generado",
+    "colores": [
+      "#35204D",
+      "#7A4A8C",
+      "#C68BA6",
+      "#F3D9CF"
+    ],
+    "imagen": null
+  },
+  "fotos": [
+    {
+      "id": "0001",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-04-23",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "4,3 mm",
+        "f/7,1",
+        "1/640 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#92887d"
+    },
+    {
+      "id": "0002",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-04-23",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "11,1 mm",
+        "f/4",
+        "1/320 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#b6a896"
+    },
+    {
+      "id": "0003",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-04-23",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "4,3 mm",
+        "f/2,4",
+        "1/200 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#96927f"
+    },
+    {
+      "id": "0004",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-04-23",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "4,3 mm",
+        "f/7,1",
+        "1/250 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#a8a792"
+    },
+    {
+      "id": "0005",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-04-23",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "11,1 mm",
+        "f/11",
+        "1/100 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#86856c"
+    },
+    {
+      "id": "0006",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-04-23",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "11,1 mm",
+        "f/11",
+        "1/250 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#837b72"
+    },
+    {
+      "id": "0007",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-04-23",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "18 mm",
+        "f/16",
+        "1/60 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#8d8167"
+    },
+    {
+      "id": "0008",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-04-23",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "21,3 mm",
+        "f/18",
+        "1/80 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#5d5d48"
+    },
+    {
+      "id": "0009",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-04-23",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "18 mm",
+        "f/16",
+        "1/400 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#62615b"
+    },
+    {
+      "id": "0010",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-04-23",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "6,8 mm",
+        "f/9",
+        "1/160 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#8e8b6d"
+    },
+    {
+      "id": "0011",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-04-23",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "4,3 mm",
+        "f/2,4",
+        "1/15 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#989481"
+    }
+  ]
+}

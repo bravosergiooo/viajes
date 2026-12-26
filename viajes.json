@@ -1,0 +1,52 @@
+{
+  "viajes": [
+    {
+      "slug": "gerona",
+      "titulo": "Gerona",
+      "fecha_inicio": "2026-06-28",
+      "fecha_fin": "2026-07-03",
+      "color_texto": "#0044FF",
+      "fotos": 78
+    },
+    {
+      "slug": "miranda-do-douro",
+      "titulo": "Miranda do Douro",
+      "fecha_inicio": "2026-04-23",
+      "fecha_fin": "2026-04-23",
+      "color_texto": "#7A3E9D",
+      "fotos": 11
+    },
+    {
+      "slug": "santona",
+      "titulo": "Santoña",
+      "fecha_inicio": "2025-12-27",
+      "fecha_fin": "2025-12-30",
+      "color_texto": "#0B6E6E",
+      "fotos": 53
+    },
+    {
+      "slug": "huesca",
+      "titulo": "Huesca",
+      "fecha_inicio": "2025-07-25",
+      "fecha_fin": "2025-07-31",
+      "color_texto": "#4F6B1F",
+      "fotos": 64
+    },
+    {
+      "slug": "coimbra",
+      "titulo": "Coimbra",
+      "fecha_inicio": "2025-04-18",
+      "fecha_fin": "2025-04-20",
+      "color_texto": "#B3263A",
+      "fotos": 56
+    },
+    {
+      "slug": "almeria",
+      "titulo": "Almería",
+      "fecha_inicio": "2024-12-28",
+      "fecha_fin": "2024-12-30",
+      "color_texto": "#B5471B",
+      "fotos": 18
+    }
+  ]
+}
