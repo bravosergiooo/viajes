@@ -11,7 +11,7 @@ titulo: "Santoña"
 
 # Fechas en formato año-mes-día
 fecha_inicio: "2025-12-27"
-fecha_fin: "2025-12-30"
+fecha_fin: "2026-1-2"
 
 # Color del título en la portada y de los textos dentro del viaje.
 # Mejor un color oscuro o intenso: el fondo es blanco.
