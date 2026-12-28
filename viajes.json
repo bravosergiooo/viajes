@@ -6,7 +6,18 @@
       "fecha_inicio": "2026-06-28",
       "fecha_fin": "2026-07-03",
       "color_texto": "#0044FF",
-      "fotos": 78
+      "fotos": 78,
+      "version": 1798289810571,
+      "planeta": {
+        "modo": "generado",
+        "colores": [
+          "#0A2463",
+          "#1E5AA8",
+          "#3E92CC",
+          "#BFE3F2"
+        ],
+        "imagen": null
+      }
     },
     {
       "slug": "miranda-do-douro",
@@ -14,7 +25,18 @@
       "fecha_inicio": "2026-04-23",
       "fecha_fin": "2026-04-23",
       "color_texto": "#7A3E9D",
-      "fotos": 11
+      "fotos": 11,
+      "version": 1798289812001,
+      "planeta": {
+        "modo": "generado",
+        "colores": [
+          "#35204D",
+          "#7A4A8C",
+          "#C68BA6",
+          "#F3D9CF"
+        ],
+        "imagen": null
+      }
     },
     {
       "slug": "santona",
@@ -22,7 +44,18 @@
       "fecha_inicio": "2025-12-27",
       "fecha_fin": "2025-12-30",
       "color_texto": "#0B6E6E",
-      "fotos": 53
+      "fotos": 53,
+      "version": 1798289785787,
+      "planeta": {
+        "modo": "generado",
+        "colores": [
+          "#06323B",
+          "#0F6B72",
+          "#4FA9A3",
+          "#CFE8DC"
+        ],
+        "imagen": null
+      }
     },
     {
       "slug": "huesca",
@@ -30,7 +63,18 @@
       "fecha_inicio": "2025-07-25",
       "fecha_fin": "2025-07-31",
       "color_texto": "#4F6B1F",
-      "fotos": 64
+      "fotos": 64,
+      "version": 1798289797147,
+      "planeta": {
+        "modo": "generado",
+        "colores": [
+          "#26351A",
+          "#6B7F35",
+          "#C9A24B",
+          "#F0DFA8"
+        ],
+        "imagen": null
+      }
     },
     {
       "slug": "coimbra",
@@ -38,7 +82,18 @@
       "fecha_inicio": "2025-04-18",
       "fecha_fin": "2025-04-20",
       "color_texto": "#B3263A",
-      "fotos": 56
+      "fotos": 56,
+      "version": 1798289791073,
+      "planeta": {
+        "modo": "generado",
+        "colores": [
+          "#5B1420",
+          "#B23A3F",
+          "#E08A72",
+          "#F5DCCB"
+        ],
+        "imagen": null
+      }
     },
     {
       "slug": "almeria",
@@ -46,7 +101,18 @@
       "fecha_inicio": "2024-12-28",
       "fecha_fin": "2024-12-30",
       "color_texto": "#B5471B",
-      "fotos": 18
+      "fotos": 18,
+      "version": 1798289780820,
+      "planeta": {
+        "modo": "generado",
+        "colores": [
+          "#5A2A16",
+          "#B5622F",
+          "#E0A060",
+          "#F6DDB0"
+        ],
+        "imagen": null
+      }
     }
   ]
 }
