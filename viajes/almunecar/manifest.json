@@ -1,0 +1,1210 @@
+{
+  "version": 1798833601663,
+  "titulo": "Almuñecar",
+  "fecha_inicio": "2026-12-27",
+  "fecha_fin": "2027-01-02",
+  "color_texto": "#41B4B4",
+  "texto": "",
+  "planeta": {
+    "modo": "generado",
+    "colores": [
+      "#596773",
+      "#56989F",
+      "#41B4B4",
+      "#4364C7"
+    ],
+    "imagen": null
+  },
+  "fotos": [
+    {
+      "id": "0001",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-27",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "5,1 mm",
+        "f/2,5",
+        "1/20 s",
+        "ISO 800"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#504533"
+    },
+    {
+      "id": "0002",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-27",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "4,3 mm",
+        "f/2,4",
+        "1/8 s",
+        "ISO 400"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#6c6054"
+    },
+    {
+      "id": "0003",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-27",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "4,3 mm",
+        "f/2,4",
+        "1/8 s",
+        "ISO 400"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#4d4235"
+    },
+    {
+      "id": "0004",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-28",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "4,3 mm",
+        "f/7,1",
+        "1/80 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#757e90"
+    },
+    {
+      "id": "0005",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-28",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "5,8 mm",
+        "f/2,8",
+        "1/60 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#b9a388"
+    },
+    {
+      "id": "0006",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-28",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "6,8 mm",
+        "f/3,2",
+        "1/6 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#85623a"
+    },
+    {
+      "id": "0007",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-28",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "5,1 mm",
+        "f/2,5",
+        "1/5 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#513c2b"
+    },
+    {
+      "id": "0008",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-28",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "4,3 mm",
+        "f/2,4",
+        "1/15 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#a4a9aa"
+    },
+    {
+      "id": "0009",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-28",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "9,5 mm",
+        "f/3,5",
+        "1/160 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#484440"
+    },
+    {
+      "id": "0010",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-28",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "21,3 mm",
+        "f/5,9",
+        "1/60 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#997f66"
+    },
+    {
+      "id": "0011",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-28",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "18 mm",
+        "f/5,6",
+        "1/160 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#a08971"
+    },
+    {
+      "id": "0012",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-28",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "8 mm",
+        "f/3,2",
+        "1/200 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#725f48"
+    },
+    {
+      "id": "0013",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-28",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "15,3 mm",
+        "f/14",
+        "1/80 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#494125"
+    },
+    {
+      "id": "0014",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-28",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "6,8 mm",
+        "f/9",
+        "1/200 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#506274"
+    },
+    {
+      "id": "0015",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-28",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "6,8 mm",
+        "f/3,2",
+        "1/80 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#8d824c"
+    },
+    {
+      "id": "0016",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-28",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "8 mm",
+        "f/3,2",
+        "1/200 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1499,
+      "color": "#82623d"
+    },
+    {
+      "id": "0017",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "4,3 mm",
+        "f/2,4",
+        "1/640 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#8f8987"
+    },
+    {
+      "id": "0018",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "6,8 mm",
+        "f/9",
+        "1/320 s",
+        "ISO 100"
+      ],
+      "ancho": 1499,
+      "alto": 2000,
+      "color": "#345b7f"
+    },
+    {
+      "id": "0019",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "15,3 mm",
+        "f/5",
+        "1/500 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#c3baad"
+    },
+    {
+      "id": "0020",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "6,8 mm",
+        "f/3,2",
+        "1/250 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#b6a384"
+    },
+    {
+      "id": "0021",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "9,5 mm",
+        "f/10",
+        "1/640 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#837964"
+    },
+    {
+      "id": "0022",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "5,8 mm",
+        "f/8",
+        "1/320 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#908061"
+    },
+    {
+      "id": "0023",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "4,3 mm",
+        "f/7,1",
+        "1/400 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#b2a184"
+    },
+    {
+      "id": "0024",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "13 mm",
+        "f/13",
+        "1/320 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#8a785d"
+    },
+    {
+      "id": "0025",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "5,1 mm",
+        "f/7,1",
+        "1/320 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#a2927a"
+    },
+    {
+      "id": "0026",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "4,3 mm",
+        "f/7,1",
+        "1/200 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#b1a99e"
+    },
+    {
+      "id": "0027",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "11,1 mm",
+        "f/11",
+        "1/80 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#4d6483"
+    },
+    {
+      "id": "0028",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "5,8 mm",
+        "f/2,8",
+        "1/500 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#7a8ba7"
+    },
+    {
+      "id": "0029",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "11,1 mm",
+        "f/4",
+        "1/400 s",
+        "ISO 100"
+      ],
+      "ancho": 1501,
+      "alto": 2000,
+      "color": "#827461"
+    },
+    {
+      "id": "0030",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "4,3 mm",
+        "f/7,1",
+        "1/200 s",
+        "ISO 100"
+      ],
+      "ancho": 1499,
+      "alto": 2000,
+      "color": "#7b7067"
+    },
+    {
+      "id": "0031",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "8 mm",
+        "f/3,2",
+        "1/320 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#bbad96"
+    },
+    {
+      "id": "0032",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "13 mm",
+        "f/13",
+        "1/400 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#928169"
+    },
+    {
+      "id": "0033",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "13 mm",
+        "f/4,5",
+        "1/200 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#f5f5e9"
+    },
+    {
+      "id": "0034",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "5,1 mm",
+        "f/7,1",
+        "1/1600 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#757268"
+    },
+    {
+      "id": "0035",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "5,1 mm",
+        "f/7,1",
+        "1/400 s",
+        "ISO 100"
+      ],
+      "ancho": 1501,
+      "alto": 2000,
+      "color": "#bc8f76"
+    },
+    {
+      "id": "0036",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "8 mm",
+        "f/9",
+        "1/400 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#928676"
+    },
+    {
+      "id": "0037",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "5,1 mm",
+        "f/7,1",
+        "1/125 s",
+        "ISO 100"
+      ],
+      "ancho": 1501,
+      "alto": 2000,
+      "color": "#71654a"
+    },
+    {
+      "id": "0038",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-29",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "15,3 mm",
+        "f/14",
+        "1/80 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#5b6c77"
+    },
+    {
+      "id": "0039",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-30",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "6,8 mm",
+        "f/9",
+        "1/125 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#596775"
+    },
+    {
+      "id": "0040",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-30",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "6,8 mm",
+        "f/9",
+        "1/500 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#6e7164"
+    },
+    {
+      "id": "0041",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-30",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "18 mm",
+        "f/5,6",
+        "1/1000 s",
+        "ISO 80"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#4e4835"
+    },
+    {
+      "id": "0042",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-30",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "9,5 mm",
+        "f/10",
+        "1/60 s",
+        "ISO 80"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#888374"
+    },
+    {
+      "id": "0043",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-30",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "15,3 mm",
+        "f/5",
+        "1/160 s",
+        "ISO 80"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#c5c5c1"
+    },
+    {
+      "id": "0044",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-30",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "21,3 mm",
+        "f/5,9",
+        "1/125 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#785845"
+    },
+    {
+      "id": "0045",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-30",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "6,8 mm",
+        "f/3,2",
+        "1/3 s",
+        "ISO 100"
+      ],
+      "ancho": 1499,
+      "alto": 2000,
+      "color": "#545750"
+    },
+    {
+      "id": "0046",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-30",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "6,8 mm",
+        "f/3,2",
+        "1/8 s",
+        "ISO 100"
+      ],
+      "ancho": 1501,
+      "alto": 2000,
+      "color": "#3c3b3b"
+    },
+    {
+      "id": "0047",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-30",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "4,3 mm",
+        "f/2,4",
+        "1/30 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#332b24"
+    },
+    {
+      "id": "0048",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-30",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "4,3 mm",
+        "f/2,4",
+        "1/30 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#6b5138"
+    },
+    {
+      "id": "0049",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-30",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "4,3 mm",
+        "f/2,4",
+        "1/30 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#442c19"
+    },
+    {
+      "id": "0050",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-31",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "21,3 mm",
+        "f/5,9",
+        "1/1250 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#404e59"
+    },
+    {
+      "id": "0051",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-31",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "11,1 mm",
+        "f/11",
+        "1/250 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#7e99b2"
+    },
+    {
+      "id": "0052",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-31",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "11,1 mm",
+        "f/11",
+        "1/250 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#3a5556"
+    },
+    {
+      "id": "0053",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-31",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "8 mm",
+        "f/3,2",
+        "1/320 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#555042"
+    },
+    {
+      "id": "0054",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-31",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "6,8 mm",
+        "f/9",
+        "1/160 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#62655e"
+    },
+    {
+      "id": "0055",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-31",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "13 mm",
+        "f/13",
+        "1/80 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#54676c"
+    },
+    {
+      "id": "0056",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-31",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "5,8 mm",
+        "f/2,8",
+        "1/1600 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1499,
+      "color": "#787767"
+    },
+    {
+      "id": "0057",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-31",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "4,3 mm",
+        "f/7,1",
+        "1/1000 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#47403a"
+    },
+    {
+      "id": "0058",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-31",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "9,5 mm",
+        "f/3,5",
+        "1/160 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#6a5833"
+    },
+    {
+      "id": "0059",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-31",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "4,3 mm",
+        "f/7,1",
+        "1/320 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#312c2c"
+    },
+    {
+      "id": "0060",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-31",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "6,8 mm",
+        "f/9",
+        "1/100 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#6a6f70"
+    },
+    {
+      "id": "0061",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-31",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "5,8 mm",
+        "f/8",
+        "1/250 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#77705a"
+    },
+    {
+      "id": "0062",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-31",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "5,1 mm",
+        "f/7,1",
+        "1/1600 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#41372b"
+    },
+    {
+      "id": "0063",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-31",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "5,1 mm",
+        "f/7,1",
+        "1/1600 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#38322a"
+    },
+    {
+      "id": "0064",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-31",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "5,1 mm",
+        "f/7,1",
+        "1/1600 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#362f24"
+    },
+    {
+      "id": "0065",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-31",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "5,1 mm",
+        "f/7,1",
+        "1/160 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#4c555a"
+    },
+    {
+      "id": "0066",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-31",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "5,1 mm",
+        "f/7,1",
+        "1/1600 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#3e372c"
+    },
+    {
+      "id": "0067",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-31",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "11,1 mm",
+        "f/11",
+        "1/125 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#7a704a"
+    },
+    {
+      "id": "0068",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2026-12-31",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "11,1 mm",
+        "f/4",
+        "1/8 s",
+        "ISO 100"
+      ],
+      "ancho": 2000,
+      "alto": 1500,
+      "color": "#473c2d"
+    },
+    {
+      "id": "0069",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2027-01-01",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "21,3 mm",
+        "f/18",
+        "1/80 s",
+        "ISO 100"
+      ],
+      "ancho": 1499,
+      "alto": 2000,
+      "color": "#727866"
+    },
+    {
+      "id": "0070",
+      "orden": null,
+      "titulo": null,
+      "fecha": "2027-01-01",
+      "camara": "SONY DSC-W380",
+      "lente": null,
+      "ajustes": [
+        "4,3 mm",
+        "f/7,1",
+        "1/1600 s",
+        "ISO 100"
+      ],
+      "ancho": 1500,
+      "alto": 2000,
+      "color": "#312a22"
+    }
+  ]
+}

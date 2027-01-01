@@ -1,6 +1,14 @@
 {
   "viajes": [
     {
+      "slug": "almunecar",
+      "titulo": "Almuñecar",
+      "fecha_inicio": "2026-12-27",
+      "fecha_fin": "2027-01-02",
+      "color_texto": "#41B4B4",
+      "fotos": 70
+    },
+    {
       "slug": "gerona",
       "titulo": "Gerona",
       "fecha_inicio": "2026-06-28",
